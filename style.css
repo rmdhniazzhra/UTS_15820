@@ -1,0 +1,848 @@
+/* Reset dan base styles */
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  background-color: #fffaf0;
+  color: #333;
+}
+
+/* Header */
+header {
+  background: #ea580c;
+  color: #fff;
+  text-align: center;
+  padding: 1em;
+  position: sticky;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  display: inline-block;
+  background-color: white;
+  color: #ea580c;
+  text-decoration: none;
+  margin: 5px;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+  background-color: #f97316;
+  color: white;
+}
+
+/* Container dan layout */
+.container article img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.content,
+.sidebar {
+  background-color: white;
+  border-radius: 10px;
+  padding: 20px;
+  flex: 1;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar {
+  max-width: 300px;
+}
+
+.sidebar img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.featured-img {
+  width: 100%;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+
+.readmore,
+.more {
+  color: #ea580c;
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-block;
+  margin-top: 10px;
+}
+
+.readmore:hover,
+.more:hover {
+  text-decoration: underline;
+}
+
+/* Artikel dan gambar - MODIFIKASI UNTUK CLICKABLE */
+article {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+article:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+article a {
+  text-decoration: none;
+  color: inherit;
+}
+
+article h3 a.readmore {
+  color: #ea580c;
+  text-decoration: none;
+}
+
+article h3 a.readmore:hover {
+  text-decoration: underline;
+}
+
+article img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+article a:hover img {
+  transform: scale(1.03);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.articles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  margin-top: 20px;
+}
+
+article h3 {
+  margin-top: 10px;
+  font-size: 1.1em;
+  color: #ea580c;
+}
+
+article p {
+  font-size: 0.95em;
+  color: #444;
+  line-height: 1.6;
+  margin-bottom: 10px;
+  text-align: justify;
+}
+
+/* Sidebar - MODIFIKASI UNTUK CLICKABLE */
+.sidebar img {
+  width: 100%;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.sidebar a:hover img {
+  transform: scale(1.05);
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding: 25px;
+  max-width: 1150px;
+  margin: auto;
+  gap: 30px;
+}
+
+.content {
+  flex: 2;
+  min-width: 600px;
+}
+
+.sidebar {
+  flex: 1;
+  min-width: 280px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 992px) {
+  .container {
+    flex-direction: column;
+    padding: 15px;
+    gap: 20px;
+  }
+
+  .content,
+  .sidebar {
+    max-width: 100%;
+    min-width: unset;
+  }
+
+  article img {
+    height: 250px;
+  }
+
+  nav a {
+    padding: 8px 16px;
+    margin: 3px;
+  }
+}
+
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 1.3em;
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 5px;
+  }
+
+  nav a {
+    display: block;
+    font-size: 0.9em;
+    padding: 8px 12px;
+    border-radius: 20px;
+  }
+
+  .container {
+    flex-direction: column;
+    padding: 10px;
+  }
+
+  .articles {
+    grid-template-columns: 1fr;
+  }
+
+  article img {
+    height: 220px;
+  }
+
+  .galery {
+    order: -1;
+    max-width: 100%;
+  }
+}
+
+@media (min-width: 1400px) {
+  .container {
+    max-width: 1300px;
+  }
+
+  article img {
+    height: 300px;
+  }
+}
+
+/* Footer */
+footer {
+  background-color: #ea580c;
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+  margin-top: 30px;
+}
+
+/* Wadah Grid Galeri */
+.gallery-grid {
+    display: grid; 
+    grid-template-columns: 1fr 1fr; /* Diperbaiki: Mengatur dua kolom dengan lebar yang sama (1 fraction masing-masing) */
+    gap: 15px; /* Jarak antar kotak */
+    padding: 10px;
+}
+
+/* Item di Galeri (Kotak Foto + Keterangan) */
+.gallery-item {
+    display: block;
+    text-decoration: none;
+    text-align: center;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+/* Gambar di dalam Kotak */
+.gallery-item img {
+    width: 100%; 
+    height: 150px; 
+    object-fit: cover; 
+}
+
+/* Keterangan di Bawah Foto */
+.gallery-item .caption {
+    padding: 10px 5px;
+    background-color: white;
+    color: #333;
+    font-size: 0.9em;
+    font-weight: 500;
+}
+
+.recipes-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding: 20px;
+}
+
+.recipe-card {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+}
+
+.recipe-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.rating {
+  color: gold;
+  margin: 10px 0;
+}
+
+.like-btn {
+  background: none;
+  border: none;
+  color: red;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.tags {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.tag {
+  background: #f0f0f0;
+  padding: 5px 10px;
+  border-radius: 15px;
+  font-size: 12px;
+}
+
+/* Galeri Styles */
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.gallery-item {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.gallery-item .caption {
+    padding: 15px;
+    text-align: center;
+}
+
+.gallery-item .caption h3 {
+    margin: 0 0 5px 0;
+    font-size: 1.1em;
+    color: #ea580c;
+}
+
+.gallery-item .caption p {
+    margin: 0;
+    font-size: 0.9em;
+    color: #666;
+}
+
+/* Responsive Design untuk Galeri */
+@media (max-width: 1200px) {
+    .gallery-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .gallery-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .gallery-item img {
+        height: 180px;
+    }
+}
+
+@media (max-width: 480px) {
+    .gallery-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .gallery-item img {
+        height: 200px;
+    }
+}
+
+/* Login Center Container */
+.login-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 70vh;
+    width: 100%;
+}
+
+/* Login Section Styles */
+.login-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 40px 20px;
+}
+
+.login-container {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    padding: 40px;
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.login-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.login-header h2 {
+    color: #ea580c;
+    margin-bottom: 10px;
+    font-size: 1.8em;
+}
+
+.login-header p {
+    color: #666;
+    margin: 0;
+}
+
+/* Form Styles */
+.login-form {
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #333;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #e5e5e5;
+    border-radius: 8px;
+    font-size: 1em;
+    transition: border-color 0.3s ease;
+    box-sizing: border-box;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #ea580c;
+}
+
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.remember-me {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.remember-me input {
+    margin-right: 8px;
+}
+
+.remember-me span {
+    color: #333;
+    font-size: 0.9em;
+}
+
+.forgot-password {
+    color: #ea580c;
+    text-decoration: none;
+    font-size: 0.9em;
+}
+
+.forgot-password:hover {
+    text-decoration: underline;
+}
+
+.login-btn {
+    width: 100%;
+    background: #ea580c;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 8px;
+    font-size: 1.1em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.login-btn:hover {
+    background: #f97316;
+}
+
+.login-footer {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid #e5e5e5;
+}
+
+.login-footer p {
+    margin: 0;
+    color: #666;
+}
+
+.login-footer a {
+    color: #ea580c;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.login-footer a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive Design untuk Login */
+@media (max-width: 768px) {
+    .login-center {
+        min-height: 60vh;
+    }
+    
+    .login-container {
+        padding: 30px 25px;
+        margin: 20px;
+    }
+    
+    .login-header h2 {
+        font-size: 1.5em;
+    }
+    
+    .form-options {
+        flex-direction: column;
+        gap: 15px;
+        align-items: flex-start;
+    }
+    
+    .forgot-password {
+        align-self: flex-end;
+    }
+}
+
+@media (max-width: 480px) {
+    .login-center {
+        min-height: 50vh;
+        padding: 20px 0;
+    }
+    
+    .login-container {
+        padding: 25px 20px;
+        margin: 15px;
+    }
+    
+    .login-header h2 {
+        font-size: 1.3em;
+    }
+    
+    .form-group input {
+        padding: 10px 12px;
+    }
+    
+    .login-btn {
+        padding: 12px;
+    }
+}
+
+/* Tutorial Video Styles */
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 20px 0;
+}
+
+.video-item {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.video-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.video-container {
+    position: relative;
+    width: 100%;
+    height: 0;
+    padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+    overflow: hidden;
+}
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.video-info {
+    padding: 20px;
+}
+
+.video-info h3 {
+    margin: 0 0 10px 0;
+    font-size: 1.1em;
+    color: #ea580c;
+    line-height: 1.4;
+}
+
+.video-info p {
+    margin: 5px 0;
+    font-size: 0.9em;
+    color: #666;
+}
+
+.video-info p:first-of-type {
+    color: #888;
+    font-size: 0.85em;
+}
+
+.subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+    font-size: 1.1em;
+}
+
+/* Responsive Design untuk Video Grid */
+@media (max-width: 1200px) {
+    .video-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .video-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    
+    .video-info {
+        padding: 15px;
+    }
+    
+    .video-info h3 {
+        font-size: 1em;
+    }
+}
+
+@media (max-width: 480px) {
+    .video-grid {
+        gap: 12px;
+    }
+    
+    .video-info {
+        padding: 12px;
+    }
+    
+    .video-info h3 {
+        font-size: 0.95em;
+    }
+    
+    .video-info p {
+        font-size: 0.85em;
+    }
+}
+
+/* Preview Section Styles */
+.preview-section {
+    margin-top: 40px;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.preview-section h3 {
+    color: #ea580c;
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 1.4em;
+}
+
+.preview-tables {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.data-preview {
+    width: 100%;
+    border-collapse: collapse;
+    background: #f8fafc;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.data-preview thead {
+    background: #ea580c;
+    color: white;
+}
+
+.data-preview th {
+    padding: 15px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 1em;
+}
+
+.data-preview td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #e5e5e5;
+    vertical-align: top;
+}
+
+.data-preview tr:last-child td {
+    border-bottom: none;
+}
+
+.data-preview tbody tr:nth-child(even) {
+    background: rgba(255, 255, 255, 0.5);
+}
+
+.data-preview tbody tr:hover {
+    background: rgba(234, 88, 12, 0.05);
+}
+
+/* Status Styles */
+.status-pending {
+    background: #fef3c7;
+    color: #92400e;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.85em;
+    font-weight: 500;
+}
+
+.status-approved {
+    background: #d1fae5;
+    color: #065f46;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.85em;
+    font-weight: 500;
+}
+
+.status-rejected {
+    background: #fee2e2;
+    color: #991b1b;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.85em;
+    font-weight: 500;
+}
+
+/* Responsive Design untuk Preview Tables */
+@media (max-width: 768px) {
+    .preview-tables {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    
+    .data-preview {
+        font-size: 0.9em;
+    }
+    
+    .data-preview th,
+    .data-preview td {
+        padding: 10px 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .preview-section {
+        padding: 15px;
+        margin-top: 30px;
+    }
+    
+    .data-preview {
+        font-size: 0.85em;
+    }
+    
+    .data-preview th,
+    .data-preview td {
+        padding: 8px 10px;
+    }
+    
+    .preview-section h3 {
+        font-size: 1.2em;
+    }
+}

@@ -1,0 +1,306 @@
+/* Styles khusus untuk halaman detail resep */
+
+/* Recipe Header */
+.recipe-header {
+    text-align: center;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #ea580c;
+}
+
+.recipe-meta {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 15px 0;
+    flex-wrap: wrap;
+}
+
+.meta-item {
+    background: #f97316;
+    color: white;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.85em;
+    font-weight: 500;
+}
+
+/* Back Button */
+.back-button {
+    display: inline-flex;
+    align-items: center;
+    background: #ea580c;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+    margin-bottom: 20px;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.back-button:hover {
+    background: #f97316;
+    transform: translateX(-5px);
+    box-shadow: 0 4px 12px rgba(234, 88, 12, 0.3);
+}
+
+/* Recipe Image */
+.recipe-image {
+    display: block;
+    width: 50vh;
+    height: 50vh;
+    object-fit: cover;
+    border-radius: 15px;
+    margin: 20px 0;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Ingredients Section */
+.ingredients-section {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    border-left: 5px solid #ea580c;
+}
+
+.ingredients-section h2 {
+    color: #ea580c;
+    margin-bottom: 20px;
+    font-size: 1.4em;
+}
+
+.ingredients-section h3 {
+    color: #f97316;
+    margin: 20px 0 15px 0;
+    font-size: 1.1em;
+}
+
+.ingredient-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.ingredient-item {
+    display: flex;
+    align-items: center;
+    padding: 12px 15px;
+    margin-bottom: 8px;
+    background: #fffaf0;
+    border-radius: 10px;
+    border-left: 4px solid #f97316;
+    transition: all 0.3s ease;
+}
+
+.ingredient-item:hover {
+    background: #ffedd5;
+    transform: translateX(5px);
+}
+
+.checkbox {
+    margin-right: 15px;
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    accent-color: #ea580c;
+}
+
+/* Steps Section */
+.steps-section {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    border-left: 5px solid #ea580c;
+}
+
+.steps-section h2 {
+    color: #ea580c;
+    margin-bottom: 20px;
+    font-size: 1.4em;
+}
+
+.step-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    counter-reset: step-counter;
+}
+
+.step-item {
+    padding: 20px;
+    margin-bottom: 15px;
+    background: #fffaf0;
+    border-radius: 10px;
+    border: 1px solid #ffedd5;
+    display: flex;
+    align-items: flex-start;
+    transition: all 0.3s ease;
+}
+
+.step-item:hover {
+    background: #ffedd5;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.step-number {
+    background: #ea580c;
+    color: white;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 15px;
+    font-weight: bold;
+    font-size: 0.9em;
+    flex-shrink: 0;
+}
+
+.step-item strong {
+    color: #ea580c;
+    display: block;
+    margin-bottom: 5px;
+}
+
+/* Tips Section */
+.tips-section {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    border-left: 5px solid #10b981;
+}
+
+.tips-section h2 {
+    color: #10b981;
+    margin-bottom: 20px;
+    font-size: 1.4em;
+}
+
+.tip-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.tip-item {
+    padding: 12px 15px;
+    margin-bottom: 8px;
+    background: #f0fdf4;
+    border-radius: 8px;
+    border-left: 4px solid #10b981;
+    position: relative;
+    padding-left: 40px;
+}
+
+.tip-item:before {
+    content: "💡";
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+/* Nutrition Section */
+.nutrition-section {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    border-left: 5px solid #3b82f6;
+}
+
+.nutrition-section h2 {
+    color: #3b82f6;
+    margin-bottom: 20px;
+    font-size: 1.4em;
+}
+
+.nutrition-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+}
+
+.nutrition-item {
+    background: #f0f9ff;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    border: 1px solid #e0f2fe;
+}
+
+.nutrition-label {
+    display: block;
+    font-weight: 600;
+    color: #3b82f6;
+    margin-bottom: 5px;
+}
+
+.nutrition-value {
+    display: block;
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #1e40af;
+}
+
+/* Responsive Design untuk Halaman Detail */
+@media (max-width: 768px) {
+    .recipe-meta {
+        gap: 10px;
+    }
+    
+    .meta-item {
+        font-size: 0.8em;
+        padding: 4px 10px;
+    }
+    
+    .ingredients-section,
+    .steps-section,
+    .tips-section,
+    .nutrition-section {
+        padding: 20px;
+    }
+    
+    .step-item {
+        padding: 15px;
+        flex-direction: column;
+    }
+    
+    .step-number {
+        margin-right: 0;
+        margin-bottom: 10px;
+    }
+    
+    .nutrition-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .ingredient-item {
+        padding: 10px 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .recipe-header h1 {
+        font-size: 1.5em;
+    }
+    
+    .nutrition-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .back-button {
+        padding: 8px 16px;
+        font-size: 0.9em;
+    }
+}

@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Resep - ResepKita</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>ResepKita</h1>
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="pembuka.html">Pembuka</a>
+            <a href="utama.html">Utama</a>
+            <a href="desserts.html">Penutup</a>
+            <a href="lokal.html">Makanan Indonesia</a>
+            <a href="quick-resep.html">Resep Kilat</a>
+            <a href="cooking-tips.html">Tips</a>
+            <a href="galery.html">Galeri</a>
+            <a href="tutorial.html">Tutorial</a>
+            <a href="form.html" class="active">Tambahkan Resep</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="content">
+            <h2>Form Submit Resep Baru</h2>
+            <p class="subtitle">Bagikan resep masakan Anda dengan komunitas ResepKita</p>
+            
+            <form class="recipe-form">
+                <table class="form-table">
+                    <!-- Informasi Dasar Resep -->
+                    <tr>
+                        <td colspan="2" class="section-header">
+                            <h3>Informasi Dasar Resep</h3>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><label for="recipe-name">Nama Resep *</label></td>
+                        <td><input type="text" id="recipe-name" name="recipe-name" value="Nasi Goreng Special" required></td>
+                    </tr>
+                    <tr>
+                        <td><label for="category">Kategori *</label></td>
+                        <td>
+                            <select id="category" name="category" required>
+                                <option value="">Pilih Kategori</option>
+                                <option value="utama" selected>Hidangan Utama</option>
+                                <option value="pembuka">Hidangan Pembuka</option>
+                                <option value="penutup">Hidangan Penutup</option>
+                                <option value="indonesia">Makanan Indonesia</option>
+                                <option value="cepat">Resep Kilat</option>
+                            </select>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><label for="difficulty">Tingkat Kesulitan</label></td>
+                        <td>
+                            <select id="difficulty" name="difficulty">
+                                <option value="mudah" selected>Mudah</option>
+                                <option value="sedang">Sedang</option>
+                                <option value="sulit">Sulit</option>
+                            </select>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><label for="cooking-time">Waktu Memasak (menit)</label></td>
+                        <td><input type="number" id="cooking-time" name="cooking-time" min="1" value="20"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="servings">Untuk Berapa Porsi</label></td>
+                        <td><input type="number" id="servings" name="servings" min="1" value="4"></td>
+                    </tr>
+
+                    <!-- Bahan-bahan -->
+                    <tr>
+                        <td colspan="2" class="section-header">
+                            <h3>Bahan-bahan</h3>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td colspan="2">
+                            <div class="ingredient-row">
+                                <input type="text" name="ingredient1" value="300 gram nasi putih" class="ingredient-input">
+                            </div>
+                            <div class="ingredient-row">
+                                <input type="text" name="ingredient2" value="2 butir telur" class="ingredient-input">
+                            </div>
+                            <div class="ingredient-row">
+                                <input type="text" name="ingredient3" value="3 siung bawang putih, cincang halus" class="ingredient-input">
+                            </div>
+                            <div class="ingredient-row">
+                                <input type="text" name="ingredient4" value="2 sendok makan kecap manis" class="ingredient-input">
+                            </div>
+                            <div class="ingredient-row">
+                                <input type="text" name="ingredient5" value="1 sendok teh garam" class="ingredient-input">
+                            </div>
+                            <div class="ingredient-row">
+                                <input type="text" name="ingredient6" value="1/2 sendok teh merica" class="ingredient-input">
+                            </div>
+                        </td>
+                    </tr>
+
+                    <!-- Langkah-langkah -->
+                    <tr>
+                        <td colspan="2" class="section-header">
+                            <h3>Langkah-langkah Memasak</h3>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td colspan="2">
+                            <div class="step-row">
+                                <textarea name="step1" class="step-input">Panaskan 2 sendok makan minyak goreng dalam wajan. Tumis bawang putih hingga harum.</textarea>
+                            </div>
+                            <div class="step-row">
+                                <textarea name="step2" class="step-input">Masukkan telur, orak-arik hingga setengah matang.</textarea>
+                            </div>
+                            <div class="step-row">
+                                <textarea name="step3" class="step-input">Tambahkan nasi putih, aduk rata dengan telur dan bawang putih.</textarea>
+                            </div>
+                            <div class="step-row">
+                                <textarea name="step4" class="step-input">Bumbui dengan kecap manis, garam, dan merica. Aduk hingga rata dan matang.</textarea>
+                            </div>
+                            <div class="step-row">
+                                <textarea name="step5" class="step-input">Koreksi rasa, angkat dan sajikan hangat dengan pelengkap.</textarea>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <!-- Informasi Tambahan -->
+                    <tr>
+                        <td colspan="2" class="section-header">
+                            <h3>Informasi Tambahan</h3>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><label for="tips">Tips dan Trik</label></td>
+                        <td><textarea id="tips" name="tips">Gunakan nasi yang sudah dingin agar tidak lengket saat digoreng. Bisa ditambahkan ayam suwir atau udang untuk variasi.</textarea></td>
+                    </tr>
+                    <tr>
+                        <td><label for="photo">Foto Resep</label></td>
+                        <td>
+                            <input type="file" id="photo" name="photo" accept="image/*">
+                            <small class="file-info">Format: JPG, PNG (Maks. 2MB)</small>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><label for="video">Link Video Tutorial (YouTube)</label></td>
+                        <td><input type="url" id="video" name="video" placeholder="https://youtube.com/..."></td>
+                    </tr>
+                    <tr>
+                        <td><label for="tags">Tags</label></td>
+                        <td><input type="text" id="tags" name="tags" value="nasi goreng, praktis, mudah, Indonesia"></td>
+                    </tr>
+
+                    <!-- Informasi Pengirim -->
+                    <tr>
+                        <td colspan="2" class="section-header">
+                            <h3>Informasi Pengirim</h3>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><label for="author-name">Nama Anda *</label></td>
+                        <td><input type="text" id="author-name" name="author-name" value="Chef Eunwoo" required></td>
+                    </tr>
+                    <tr>
+                        <td><label for="author-email">Email *</label></td>
+                        <td><input type="email" id="author-email" name="author-email" value="leedongmin@resepkita.com" required></td>
+                    </tr>
+                    <tr>
+                        <td><label for="author-phone">No. Telepon</label></td>
+                        <td><input type="tel" id="author-phone" name="author-phone" value="081234567890"></td>
+                    </tr>
+
+                    <!-- Submit -->
+                    <tr>
+                        <td colspan="2" class="form-actions">
+                            <button type="submit" class="submit-btn">✓ Submit Resep</button>
+                            <button type="reset" class="reset-btn">↻ Reset Form</button>
+                        </td>
+                    </tr>
+                </table>
+            </form>
+
+            <!-- Tabel Preview Data -->
+            <div class="preview-section">
+                <h3>Preview Data Resep</h3>
+                <div class="preview-tables">
+                    
+                    <!-- Tabel Informasi Dasar -->
+                    <table class="data-preview">
+                        <thead>
+                            <tr>
+                                <th colspan="2">Informasi Dasar Resep</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Nama Resep</td>
+                                <td>Nasi Goreng Special</td>
+                            </tr>
+                            <tr>
+                                <td>Kategori</td>
+                                <td>Hidangan Utama</td>
+                            </tr>
+                            <tr>
+                                <td>Tingkat Kesulitan</td>
+                                <td>Mudah</td>
+                            </tr>
+                            <tr>
+                                <td>Waktu Memasak</td>
+                                <td>20 menit</td>
+                            </tr>
+                            <tr>
+                                <td>Untuk Porsi</td>
+                                <td>4 orang</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <!-- Tabel Bahan-bahan -->
+                    <table class="data-preview">
+                        <thead>
+                            <tr>
+                                <th>Bahan-bahan</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>300 gram nasi putih</td></tr>
+                            <tr><td>2 butir telur</td></tr>
+                            <tr><td>3 siung bawang putih, cincang halus</td></tr>
+                            <tr><td>2 sendok makan kecap manis</td></tr>
+                            <tr><td>1 sendok teh garam</td></tr>
+                            <tr><td>1/2 sendok teh merica</td></tr>
+                        </tbody>
+                    </table>
+
+                    <!-- Tabel Langkah Memasak -->
+                    <table class="data-preview">
+                        <thead>
+                            <tr>
+                                <th>Langkah-langkah Memasak</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>1. Panaskan 2 sendok makan minyak goreng dalam wajan. Tumis bawang putih hingga harum.</td></tr>
+                            <tr><td>2. Masukkan telur, orak-arik hingga setengah matang.</td></tr>
+                            <tr><td>3. Tambahkan nasi putih, aduk rata dengan telur dan bawang putih.</td></tr>
+                            <tr><td>4. Bumbui dengan kecap manis, garam, dan merica. Aduk hingga rata dan matang.</td></tr>
+                            <tr><td>5. Koreksi rasa, angkat dan sajikan hangat dengan pelengkap.</td></tr>
+                        </tbody>
+                    </table>
+
+                    <!-- Tabel Informasi Tambahan -->
+                    <table class="data-preview">
+                        <thead>
+                            <tr>
+                                <th colspan="2">Informasi Tambahan</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Tips dan Trik</td>
+                                <td>Gunakan nasi yang sudah dingin agar tidak lengket saat digoreng. Bisa ditambahkan ayam suwir atau udang untuk variasi.</td>
+                            </tr>
+                            <tr>
+                                <td>Tags</td>
+                                <td>nasi goreng, praktis, mudah, Indonesia</td>
+                            </tr>
+                            <tr>
+                                <td>Pengirim</td>
+                                <td>Chef Eunwoo (leedongmin@resepkita.com)</td>
+                            </tr>
+                            <tr>
+                                <td>Status</td>
+                                <td><span class="status-pending">Menunggu Review</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 ResepKita | Ramadhani Azzahra Endi Putri | A11.2024.15820</p>
+    </footer>
+</body>
+</html>
